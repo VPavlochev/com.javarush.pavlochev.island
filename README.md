@@ -175,7 +175,7 @@ src/main/resources/
 
 # Запуск
 
-```bash
+```
 mvn clean compile
 mvn exec:java -Dexec.mainClass="com.javarush.pavlochev.island.Main"
 Или через IntelliJ IDEA: запустить в Main.java.
@@ -184,6 +184,7 @@ mvn exec:java -Dexec.mainClass="com.javarush.pavlochev.island.Main"
 Валерий Павлочев
 Java Developer | AI Prompt Engineer
 Москва, 23.10.2026
+```
 
 
 
