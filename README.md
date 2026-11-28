@@ -1,5 +1,5 @@
 # com.javarush.pavlochev.island
-JavaRush Module 2 Final Project - Island Simulation
+JavaRush Module 2 Final Project - Island Simulation. Учебный финальный проект курса JavaRush Модуля 2 - Java Core.
 
 # Island Simulation — Многопоточная симуляция экосистемы
 
